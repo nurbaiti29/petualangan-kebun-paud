@@ -2,6 +2,10 @@
 
 Game ketuk dan seret bergaya pixel 8-bit untuk anak PAUD (usia 3–6 tahun). Anak tidak perlu membaca: setiap soal dibacakan dengan suara, dan jawaban berupa gambar besar.
 
+**Main di browser:** https://nurbaiti29.github.io/petualangan-kebun-paud/
+
+![Tampilan game](screenshot.png)
+
 ## Isi permainan
 
 Satu sesi = 8 ronde, 1 bintang per ronde.
